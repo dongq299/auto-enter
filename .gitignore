@@ -1,0 +1,4 @@
+.DS_Store
+AutoEnter
+*.o
+build/
